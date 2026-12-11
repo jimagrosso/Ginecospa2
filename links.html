@@ -52,6 +52,17 @@
   .sec{margin-top:24px}
   footer{text-align:center;font-size:11.5px;opacity:.7;margin-top:28px;line-height:1.5}
   footer a{color:var(--rosa-oscuro);font-weight:600;text-decoration:none}
+  details.sede{padding:0;overflow:hidden}
+  details.sede summary{list-style:none;display:flex;align-items:center;gap:12px;padding:13px 14px;cursor:pointer}
+  details.sede summary::-webkit-details-marker{display:none}
+  details.sede summary b{display:block;font-size:15px;color:var(--rosa-oscuro)}
+  details.sede summary small{display:block;font-size:12px;opacity:.75;margin-top:2px}
+  details.sede[open] .arrow{transform:rotate(180deg)}
+  details.sede .arrow{transition:transform .2s}
+  details.sede .body{padding:0 16px 14px}
+  .cta{margin-bottom:12px}
+  .web{display:block;text-align:center;padding:13px;border-radius:999px;border:2px solid var(--rosa-oscuro);color:var(--rosa-oscuro);
+    font-weight:700;font-size:15px;text-decoration:none;background:#fff;margin-bottom:14px}
 </style>
 </head>
 <body>
@@ -68,38 +79,41 @@
     <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>
     Escríbenos por WhatsApp
   </a>
+  <a class="web" href="/">🌐 Visita nuestra página web</a>
 
-  <h2>Nuestras sedes</h2>
-
-  <div class="sede">
-    <h3>📍 Caracas</h3>
-    <p>Torre Libertador 75, nivel TH, Av. Libertador, diagonal a la Clínica Santiago de León.</p>
-    <p class="hrs">Lunes a viernes 8:00 am – 3:00 pm · Sábados hasta las 11:00 am</p>
-    <div class="row">
-      <a class="btn map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Torre+Libertador+Av+Libertador+Caracas">Cómo llegar</a>
-      <a class="btn wa" data-sede="Caracas" href="#">WhatsApp</a>
+  <details class="sede">
+    <summary><span class="ico">📍</span><span><b>Sede Barquisimeto</b><small>Toca para ver dirección y horario</small></span><span class="arrow">⌄</span></summary>
+    <div class="body">
+      <p>Urb. Nueva Segovia, Carrera 4 entre calles 6 y 7, a una cuadra del Hotel Jirahara.</p>
+      <p class="hrs">Lunes a viernes 8:00 am – 3:00 pm · Sábados hasta las 11:00 am</p>
+      <div class="row">
+        <a class="btn map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Carrera+4+Nueva+Segovia+Barquisimeto">Cómo llegar</a>
+        <a class="btn wa" data-sede="Barquisimeto" href="#">WhatsApp</a>
+      </div>
     </div>
-  </div>
-
-  <div class="sede">
-    <h3>📍 Barquisimeto</h3>
-    <p>Urb. Nueva Segovia, Carrera 4 entre calles 6 y 7, a una cuadra del Hotel Jirahara.</p>
-    <p class="hrs">Lunes a viernes 8:00 am – 3:00 pm · Sábados hasta las 11:00 am</p>
-    <div class="row">
-      <a class="btn map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Carrera+4+Nueva+Segovia+Barquisimeto">Cómo llegar</a>
-      <a class="btn wa" data-sede="Barquisimeto" href="#">WhatsApp</a>
+  </details>
+  <details class="sede">
+    <summary><span class="ico">📍</span><span><b>Sede San Cristóbal</b><small>Toca para ver dirección y horario</small></span><span class="arrow">⌄</span></summary>
+    <div class="body">
+      <p>Clínica Dr. José María Vargas, Barrio Obrero, Calle 15 entre Carreras 22 y 23.</p>
+      <p class="hrs">Lunes a viernes 8:00 am – 3:00 pm · Sábados hasta las 11:00 am</p>
+      <div class="row">
+        <a class="btn map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Dr+Jos%C3%A9+Mar%C3%ADa+Vargas+San+Crist%C3%B3bal">Cómo llegar</a>
+        <a class="btn wa" data-sede="San Cristóbal" href="#">WhatsApp</a>
+      </div>
     </div>
-  </div>
-
-  <div class="sede">
-    <h3>📍 San Cristóbal</h3>
-    <p>Clínica Dr. José María Vargas, Barrio Obrero, Calle 15 entre Carreras 22 y 23.</p>
-    <p class="hrs">Lunes a viernes 8:00 am – 3:00 pm · Sábados hasta las 11:00 am</p>
-    <div class="row">
-      <a class="btn map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Cl%C3%ADnica+Dr+Jos%C3%A9+Mar%C3%ADa+Vargas+San+Crist%C3%B3bal">Cómo llegar</a>
-      <a class="btn wa" data-sede="San Cristóbal" href="#">WhatsApp</a>
+  </details>
+  <details class="sede">
+    <summary><span class="ico">📍</span><span><b>Sede Caracas</b><small>Toca para ver dirección y horario</small></span><span class="arrow">⌄</span></summary>
+    <div class="body">
+      <p>Torre Libertador 75, nivel TH, Av. Libertador, diagonal a la Clínica Santiago de León.</p>
+      <p class="hrs">Lunes a viernes 8:00 am – 3:00 pm · Sábados hasta las 11:00 am</p>
+      <div class="row">
+        <a class="btn map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Torre+Libertador+Av+Libertador+Caracas">Cómo llegar</a>
+        <a class="btn wa" data-sede="Caracas" href="#">WhatsApp</a>
+      </div>
     </div>
-  </div>
+  </details>
 
   <div class="sec">
     <h2>Tratamientos</h2>
@@ -107,7 +121,7 @@
     <a class="link wa-topic" data-topic="el HIFU" href="#"><span class="ico">✨</span><span><b>HIFU facial y vaginal</b><small>Firmeza y lifting sin cirugía ni agujas</small></span><span class="arrow">›</span></a>
     <a class="link" href="/quiz-sueros.html"><span class="ico">💧</span><span><b>Sueroterapia</b><small>Haz el test: ¿qué suero necesita tu cuerpo?</small></span><span class="arrow">›</span></a>
     <a class="link wa-topic" data-topic="el plasma rico en plaquetas" href="#"><span class="ico">🩸</span><span><b>Plasma rico en plaquetas</b><small>Regeneración natural de la piel y tejidos</small></span><span class="arrow">›</span></a>
-    <a class="link" href="/kegel-master-landing.html"><span class="ico">💪</span><span><b>Kegel Smart</b><small>Fortalece tu piso pélvico desde casa</small></span><span class="arrow">›</span></a>
+    <a class="link wa-topic" data-topic="el Kegel Smart" href="#"><span class="ico">💪</span><span><b>Kegel Smart</b><small>Fortalece tu piso pélvico desde casa</small></span><span class="arrow">›</span></a>
     <a class="link" href="/procedimientos.html"><span class="ico">📋</span><span><b>Todos los procedimientos</b><small>Conoce lo que hacemos</small></span><span class="arrow">›</span></a>
   </div>
 
@@ -116,7 +130,6 @@
     <a class="link" href="/que-esta-pasando-conmigo.html"><span class="ico">🔮</span><span><b>Test: ¿Qué está pasando conmigo?</b><small>Un check-in breve y privado</small></span><span class="arrow">›</span></a>
     <a class="link" href="/catalogo.html"><span class="ico">🛍️</span><span><b>Catálogo de suplementos</b><small>Longevidad, salud íntima y energía</small></span><span class="arrow">›</span></a>
     <a class="link" href="/ginecolpo.html"><span class="ico">🔬</span><span><b>Ginecolpo para médicos</b><small>Colposcopio digital WiFi</small></span><span class="arrow">›</span></a>
-    <a class="link" href="/"><span class="ico">🌐</span><span><b>Nuestra página web</b><small>ginecospa.org</small></span><span class="arrow">›</span></a>
     <a class="link" target="_blank" rel="noopener" href="https://www.instagram.com/ginecospaccs/"><span class="ico">📸</span><span><b>Instagram</b><small>@ginecospaccs</small></span><span class="arrow">›</span></a>
   </div>
 
@@ -129,10 +142,10 @@
 <script>
   // ===== Números de WhatsApp (cambiar aquí) =====
   var WA = {
-    general:        "584149796282",
-    "Caracas":      "584149796282",
-    "Barquisimeto": "584149796282",
-    "San Cristóbal":"584149796282"
+    general:        "584125366811",
+    "Caracas":      "584125366811",
+    "Barquisimeto": "584125366811",
+    "San Cristóbal":"584125366811"
   };
   function wa(num, msg){ return "https://wa.me/" + num + "?text=" + encodeURIComponent(msg); }
   document.getElementById("wa-main").href = wa(WA.general, "Hola GinecoSpa 🌸 Vengo de Instagram y quiero información.");
